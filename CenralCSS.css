@@ -1,0 +1,51 @@
+@charset "UTF-8";
+/* CSS Document */
+	ul,li,p,body {
+	
+	padding:0px
+}
+body{
+background-image: linear-gradient(25deg, rgba(30,71, 112,1) 1%, black);
+	
+}
+.title {
+	margin-left:auto;
+	margin-right:auto;
+	color: aliceblue;
+	text-align: center;
+	font-size: 40px;
+	font-style: italic;
+	background-image: url("pics/sky.jpg");
+	background-attachment: fixed;
+	background-size: cover;
+	height: 100px;
+	width: 900px;
+	border-radius: 20px
+}
+.container {
+	margin-left:auto;
+	margin-right:auto;
+	width: 850px;
+	position: sticky;
+	top: 15px;
+	z-index: 100;
+}
+
+nav li{
+	float: left;
+	padding: 20px 49px 20px 49px;
+	list-style: none;
+	border-radius: 10px;
+	margin-left: 10px;
+	background-image: url("pics/sky.jpg");
+	background-attachment: fixed;
+	background-size: cover;
+
+}
+nav li:hover {
+	filter: brightness(75%);
+}
+nav a {
+	text-decoration: none;
+	color:white
+}
